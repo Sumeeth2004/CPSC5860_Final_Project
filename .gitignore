@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Report and presentation source (not for public repo)
+report.tex
+report.pdf
+neurips_2024.sty
+presentation.tex
+presentation.pdf
+presentation_short.tex
+presentation_short.pdf
+script.md
+script_short.md
+
+# Dev/scratch files
+trial.py
+circuit/test_ngspice.sp
+
+# macOS
+.DS_Store
+._.DS_Store
+**/.DS_Store
+**/._.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Experiment logs
+/tmp/
+
+# Results figures are committed (reproducible outputs)
+# Uncomment below to ignore them:
+# experiments/figures/
