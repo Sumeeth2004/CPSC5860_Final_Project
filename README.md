@@ -174,17 +174,3 @@ The optimizer alternates between **thawing** (adding more MC samples to a promis
 
 See `circuit/synthetic_comparator.py` for the simplest example and `circuit/ngspice_ota.py` for an NGSpice-backed example.
 
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{wang2022freeze,
-  title   = {Pre-trained {G}aussian processes for {B}ayesian optimization},
-  author  = {Wang, Zi and Dahl, George E and Swersky, Kevin and Lee, Chansoo
-             and Nado, Zachary and Gilmer, Justin and Snoek, Jasper
-             and Ghahramani, Zoubin},
-  journal = {Journal of Machine Learning Research},
-  year    = {2022}
-}
-```
